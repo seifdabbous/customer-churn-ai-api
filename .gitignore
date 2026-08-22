@@ -1,0 +1,40 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# PostgreSQL / local data
+postgres_data/
+
+# Raw dataset
+data/raw/
+
+# Frontend dependencies/build
+frontend/node_modules/
+frontend/dist/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
